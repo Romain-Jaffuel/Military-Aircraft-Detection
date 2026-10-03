@@ -1,6 +1,8 @@
 # Military Aircraft Detection — YOLOv8
 This project explores how to improve recognition across dozens of aircraft classes by enriching training data beyond Kaggle, isolating the effect of adding auto-labeled video frames to highlight the role of dataset diversity.
 
+![Detection example](predict/detection_exemple.jpg)
+
 ## Context & Pipeline
 
 1) **V1 — Model trained on images (Kaggle)**  
@@ -37,6 +39,8 @@ F1 **+0.0597**, Precision **+0.0397**, Recall **+0.0704**, mAP50 **+0.0619**, mA
 
 **Interpretation (personal opinion)**: Adding video frames increases variability (angles, backgrounds, weather, resolution), which **improves recall in particular** and thus also boosts F1 and mAP. The runtime overhead is negligible.
 The comparison CSV is versioned: `comparison_common_holdout.csv`.
+
+![Detection on a test image](predict/7336cfc3c0800cfe08d21f94c48d7f5b.jpg)
 
 ## Quick test on a single image
 
