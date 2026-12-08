@@ -1,7 +1,7 @@
 task: detect
 mode: train
-model: C:\Users\Andraf\runs\detect\train18\weights\best.pt
-data: yolo_dataset/data.yaml
+model: yolov8s.pt
+data: yolo_dataset\data_v2.yaml
 epochs: 30
 time: null
 patience: 100
@@ -12,9 +12,9 @@ save_period: -1
 cache: false
 device: null
 workers: 8
-project: null
-name: train19
-exist_ok: false
+project: .
+name: YOLOv8S_trained_on_images+videos
+exist_ok: true
 pretrained: true
 optimizer: auto
 verbose: true
@@ -102,4 +102,4 @@ auto_augment: randaugment
 erasing: 0.4
 cfg: null
 tracker: botsort.yaml
-save_dir: c:\Users\Andraf\runs\detect\train19
+save_dir: YOLOv8S_trained_on_images+videos

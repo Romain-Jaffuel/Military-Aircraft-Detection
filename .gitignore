@@ -1,9 +1,7 @@
-yolo_dataset/
 data/
+aircraft_video/
 yolo_dataset/
 yolo_dataset_5cls/
-aircraft_video/
-train19/
+model_5cls/
 *.cache
 **/__pycache__/
-model_5cls/
